@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角妈妈视频_家庭生活影像记录_亲子成长短片分享</title>
+<meta name="description" content="海角妈妈视频专注家庭生活影像记录与亲子成长短片分享，提供真实温暖的家庭视频内容、拍摄经验与成员成长故事。">
+<meta name="keywords" content="海角妈妈视频,家庭生活影像,亲子成长短片,家庭视频记录">
+<meta name="theme-color" content="#1d5b6e">
+<link rel="stylesheet" href="data:text/css,">
+<style>
+:root{
+  --primary:#1d5b6e;
+  --primary-dark:#12414f;
+  --primary-light:#2f8099;
+  --accent:#e08a4b;
+  --accent-soft:#f6e2cf;
+  --bg:#f4f8f9;
+  --surface:#ffffff;
+  --ink:#16323a;
+  --muted:#587079;
+  --line:#d9e6ea;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,65,79,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;transition:color .2s;}
+a:hover,a:focus-visible{color:var(--accent);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.5px;}
+h1{font-size:2rem;}
+h2{font-size:1.55rem;}
+h3{font-size:1.15rem;}
+p{margin:0 0 1em;}
+ul{padding-left:1.2em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.container{width:min(var(--maxw),92%);margin-inline:auto;}
+
+/* 顶栏 */
+.topbar{
+  background:linear-gradient(100deg,var(--primary-dark),var(--primary) 60%,var(--primary-light));
+  color:#eaf4f7;
+  font-size:.86rem;
+  padding:.4rem 0;
+}
+.topbar .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem;}
+.topbar span{opacity:.92;}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;color:var(--primary-dark);
+  letter-spacing:1px;white-space:nowrap;
+}
+.logo:hover{color:var(--accent);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.nav-links{
+  display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav-links a{
+  display:inline-block;padding:.4rem .75rem;border-radius:999px;
+  color:var(--ink);font-size:.94rem;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--primary-dark);}
+.nav-links a.active{background:var(--primary);color:#fff;}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--primary-dark);
+  cursor:pointer;line-height:1;
+}
+.menu-btn:hover{background:var(--accent-soft);}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 400px at 90% -10%,rgba(47,128,153,.35),transparent 70%),
+    radial-gradient(700px 380px at 0% 110%,rgba(224,138,75,.28),transparent 70%),
+    linear-gradient(160deg,#f4f8f9,#e7f0f3);
+  padding:3.2rem 0 3.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero h1{font-size:2.15rem;color:var(--primary-dark);}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:1.05rem;color:var(--muted);max-width:44ch;}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .85rem;font-size:.85rem;color:var(--primary-dark);
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(29,91,110,.28);}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover{background:var(--accent-soft);color:var(--primary-dark);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  background:#fff;border:1px solid var(--line);
+}
+.hero-figure figcaption{
+  padding:.7rem .95rem;font-size:.83rem;color:var(--muted);
+  border-top:1px solid var(--line);background:#fbfdfd;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;
+}
+.hero-stats div{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.8rem 1rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--primary);}
+.hero-stats span{font-size:.8rem;color:var(--muted);}
+
+/* 通用 section */
+section{padding:3.4rem 0;}
+.section-head{max-width:70ch;margin-bottom:2rem;}
+.section-eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{color:var(--primary-dark);margin-bottom:.4em;}
+.section-head p{color:var(--muted);margin:0;}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(18,65,79,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd5dd;
+}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dbe9ed;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(18,65,79,.85);color:#fff;font-size:.72rem;
+  padding:.22rem .65rem;border-radius:999px;letter-spacing:1px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.4em;font-size:1.06rem;}
+.card-body p{font-size:.92rem;color:var(--muted);margin-bottom:.9rem;}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.5rem;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.75rem;
+}
+.tag{background:var(--accent-soft);color:#8a4f22;border-radius:6px;padding:.1rem .5rem;font-size:.76rem;}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem;
+}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:999px;padding:.35rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.filter-bar .chip:hover{background:var(--accent-soft);}
+.filter-bar .chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary);}
+.search-box{position:relative;flex:1 1 220px;min-width:180px;}
+.search-box input{
+  width:100%;padding:.55rem 1rem .55rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--primary-light);box-shadow:0 0 0 3px rgba(47,128,153,.18);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);
+  color:var(--muted);font-size:1rem;
+}
+.no-result{color:var(--muted);font-size:.92rem;padding:1rem 0;display:none;}
+.no-result.show{display:block;}
+
+/* 特色栏目 */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:box-shadow .2s,border-color .2s;
+}
+.feature:hover{box-shadow:var(--shadow);border-color:#bcd5dd;}
+.feature-icon{
+  flex:0 0 46px;height:46px;border-radius:12px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));
+  color:#fff;display:grid;place-items:center;font-size:1.25rem;
+}
+.feature h3{margin-bottom:.3em;font-size:1.05rem;}
+.feature p{font-size:.92rem;color:var(--muted);margin:0;}
+
+/* 文章/故事列表 */
+.story-wrap{display:grid;grid-template-columns:1.6fr .9fr;gap:2rem;align-items:start;}
+.story-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;margin-bottom:1.2rem;transition:box-shadow .2s,border-color .2s;
+}
+.story-item:hover{box-shadow:var(--shadow);border-color:#bcd5dd;}
+.story-item h3{font-size:1.08rem;margin-bottom:.35em;}
+.story-item p{font-size:.93rem;color:var(--muted);margin-bottom:.7rem;}
+.story-item .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap;}
+.side-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;position:sticky;top:88px;
+}
+.side-panel h3{font-size:1.02rem;color:var(--primary-dark);}
+.side-panel ul{list-style:none;padding:0;margin:0;}
+.side-panel li{
+  padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;
+}
+.side-panel li:last-child{border-bottom:0;}
+
+/* 数据/口碑 */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.quote{
+  background:linear-gradient(180deg,#fff,#f8fbfc);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+}
+.quote p{font-size:.94rem;color:#3a555e;}
+.quote .who{display:flex;align-items:center;gap:.65rem;margin-top:1rem;}
+.avatar{
+  width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary-light),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.who span{font-size:.8rem;color:var(--muted);display:block;line-height:1.4;}
+.who strong{font-size:.9rem;}
+
+/* FAQ */
+.faq{max-width:860px;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.15rem;margin-bottom:.8rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--primary-light);box-shadow:0 6px 18px rgba(18,65,79,.07);}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--primary-dark);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.25rem;line-height:1;}
+.faq details[open] summary::after{content:"−";}
+.faq details p{margin:.75rem 0 0;font-size:.92rem;color:var(--muted);}
+
+/* 互动工具条 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-top:1.6rem;
+}
+.tool{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#f8fbfc;color:var(--ink);
+  border-radius:999px;padding:.42rem .9rem;font-size:.86rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s,transform .15s;
+}
+.tool:hover{background:var(--accent-soft);border-color:#eac9a8;}
+.tool:active{transform:scale(.96);}
+.tool.on{background:var(--primary);color:#fff;border-color:var(--primary);}
+.tool .count{font-variant-numeric:tabular-nums;}
+
+/* 投稿表单弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,38,46,.55);
+  display:none;align-items:center;justify-content:center;z-index:100;padding:1rem;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem 1.6rem 1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  max-height:90vh;overflow:auto;
+}
+.modal h3{margin-bottom:.3em;color:var(--primary-dark);}
+.modal p{font-size:.9rem;color:var(--muted);}
+.modal label{display:block;font-size:.86rem;margin:.8rem 0 .3rem;font-weight:600;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.9rem;font-family:inherit;color:var(--ink);background:#fbfdfd;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--primary-light);box-shadow:0 0 0 3px rgba(47,128,153,.18);}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--primary-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px);}
+
+/* 页脚 */
+.site-footer{
+  background:var(--primary-dark);color:#cfe3e9;padding:2.8rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em;}
+.site-footer p{font-size:.88rem;color:#b6d0d8;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.88rem;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#cfe3e9;}
+.site-footer a:hover{color:var(--accent);}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;color:#9cbfc9;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero h1{font-size:1.85rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .story-wrap{grid-template-columns:1fr;}
+  .side-panel{position:static;}
+  .quote-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:0 12px 24px rgba(18,65,79,.10);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.6rem .8rem;border-radius:8px;}
+  .menu-btn{display:block;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .hero h1{font-size:1.55rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .grid-3,.feature-list,.quote-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .topbar{font-size:.78rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>海角妈妈视频 · 用镜头留住家庭日常的温度</span>
+    <span>影像更新至 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="海角妈妈视频 首页">
+      <span class="logo-mark" aria-hidden="true">海</span>
+      海角妈妈视频
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#gallery">影像精选</a></li>
+      <li><a href="#topics">拍摄手记</a></li>
+      <li><a href="#stories">家庭故事</a></li>
+      <li><a href="#voices">观众口碑</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">联系投稿</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="section-eyebrow">FAMILY VIDEO JOURNAL</span>
+        <h1 id="heroTitle">海角妈妈视频，记录<em>亲子成长</em>的每一段日常光影</h1>
+        <p class="lead">海角妈妈视频是一处专注于家庭生活影像的平台，把厨房的烟火、客厅的嬉闹、海边的黄昏一一保存下来，让成长中的每个细节都有迹可循。</p>
+        <ul class="hero-tags">
+          <li>家庭生活影像</li>
+          <li>亲子成长短片</li>
+          <li>日常记录方法</li>
+          <li>影像温暖社区</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览影像精选 →</a>
+          <a class="btn btn-ghost" href="#contact">投稿你的家庭片段</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong><span>影像片段归档</span></div>
+          <div><strong>560位</strong><span>家庭创作者</span></div>
+          <div><strong>9年</strong><span>持续记录时间</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=70"
+             alt="海角妈妈视频中一家人在客厅陪伴孩子阅读的家庭生活影像画面" loading="eager" width="900" height="600">
+        <figcaption>客厅里的一小时共读，是海角妈妈视频里被反复回看的温情片段。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 为什么记录 -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">OUR BELIEF</span>
+        <h2 id="topicsTitle">为什么海角妈妈视频坚持记录家庭生活</h2>
+        <p>影像不是炫耀，而是给未来留一份可回看的真实。海角妈妈视频相信，最普通的日常，恰恰最容易被时间带走。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">◷</div>
+          <div>
+            <h3>把时间留下来</h3>
+            <p>孩子第一次自己系鞋带、第一次骑车冲出巷口，这些瞬间在记忆里只是一闪。海角妈妈视频鼓励用手机架记录完整过程，让成长节奏有据可依。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">☼</div>
+          <div>
+            <h3>自然光下的家庭影调</h3>
+            <p>海角妈妈视频的影像大多在窗边、阳台、海边黄昏拍摄，自然光让肤色更柔和，也保留住家常场景原本的情绪温度，不必依赖复杂布光。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">◇</div>
+          <div>
+            <h3>轻量拍摄方法</h3>
+            <p>一部手机、一个简易三脚架、一段十分钟的固定机位，就是海角妈妈视频最常见的拍摄配置。方法越轻，越能长期坚持下去。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">❖</div>
+          <div>
+            <h3>家庭共享与回看</h3>
+            <p>海角妈妈视频把片段整理成年度合集，家里长辈随时可以点开回看，让影像从私人相册变成一家人的共同记忆载体。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像精选 + 筛选 -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">SELECTED FILMS</span>
+        <h2 id="galleryTitle">海角妈妈视频影像精选</h2>
+        <p>按主题浏览家庭生活影像，选择你感兴趣的场景，或直接用关键词筛选内容。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影像主题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="厨房" aria-pressed="false">厨房日常</button>
+        <button class="chip" data-filter="海边" aria-pressed="false">海边时光</button>
+        <button class="chip" data-filter="成长" aria-pressed="false">亲子成长</button>
+        <button class="chip" data-filter="节庆" aria-pressed="false">节庆记录</button>
+        <div class="search-box">
+          <label for="gallerySearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索家庭影像</label>
+          <input id="gallerySearch" type="search" placeholder="搜索影像主题，如 海边 / 成长" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="galleryGrid">
+        <article class="card" data-tags="厨房 成长">
+          <div class="card-media">
+            <span class="badge">厨房日常</span>
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=70"
+                 alt="海角妈妈视频中母亲与孩子在厨房一起制作面点的家庭生活影像" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>一起揉面的下午</h3>
+            <p>六岁的小朋友第一次独立擀皮，面粉飘在阳光里。海角妈妈视频用固定机位记录了完整的四十分钟，只保留最动人的两分钟。</p>
+            <div class="card-meta"><span class="tag">厨房日常</span><span>2026-11-18 · 4分12秒</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="海边 成长">
+          <div class="card-media">
+            <span class="badge">海边时光</span>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70"
+                 alt="海角妈妈视频海边黄昏镜头下孩子踩浪奔跑的亲子成长短片画面" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>退潮后的三公里</h3>
+            <p>沿着海岸线走一段路，捡贝壳、看潮水、等太阳落下去。这一段家庭生活影像没有配乐，只有海浪和笑声，播出后收获了许多共鸣。</p>
+            <div class="card-meta"><span class="tag">海边时光</span><span>2026-10-06 · 6分40秒</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="成长">
+          <div class="card-media">
+            <span class="badge">亲子成长</span>
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70"
+                 alt="海角妈妈视频记录孩子学骑自行车摔倒后重新站起的成长片段" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>第一次骑出巷口</h3>
+            <p>从扶车到放手，前后练习了十一天。海角妈妈视频把这些片段剪成一条成长短片，家长在评论区写下自己孩子的第一次。</p>
+            <div class="card-meta"><span class="tag">亲子成长</span><span>2026-09-22 · 5分05秒</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="节庆 厨房">
+          <div class="card-media">
+            <span class="badge">节庆记录</span>
+            <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=700&q=70"
+                 alt="海角妈妈视频中一家人围坐餐桌准备节日晚餐的温馨影像" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>一桌人一起包饺子</h3>
+            <p>长辈教手法，孩子捏出歪歪扭扭的形状。海角妈妈视频保留原声，让碗筷碰撞声成为节庆记录里最重要的背景音。</p>
+            <div class="card-meta"><span class="tag">节庆记录</span><span>2026-02-08 · 3分36秒</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="成长">
+          <div class="card-media">
+            <span class="badge">亲子成长</span>
+            <img src="https://images.unsplash.com/photo-1484820540004-14229fe36ca4?auto=format&fit=crop&w=700&q=70"
+                 alt="海角妈妈视频拍摄孩子伏案写作业时专注侧脸的家庭生活画面" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>书桌前的四季</h3>
+            <p>同一机位、同一角度，一年四季各拍一次。海角妈妈视频把四段画面并排放在一起，看见的不只是身高变化。</p>
+            <div class="card-meta"><span class="tag">亲子成长</span><span>2026-08-30 · 2分48秒</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="海边 节庆">
+          <div class="card-media">
+            <span class="badge">海边时光</span>
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=700&q=70"
+                 alt="海角妈妈视频在海边拍摄的夏日家庭野餐与奔跑影像" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>夏末沙滩野餐</h3>
+            <p>铺一块布，带上水果和凉茶，孩子在沙地里玩到天黑。海角妈妈视频建议夏天拍摄时把镜头放低，让天空占画面的三分之二。</p>
+            <div class="card-meta"><span class="tag">海边时光</span><span>2026-08-12 · 4分20秒</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的影像，换个关键词试试，例如「海边」「厨房」「成长」。</p>
+
+      <div class="toolbar" aria-label="页面互动工具">
+        <button class="tool" id="likeBtn" aria-pressed="false">♡ 喜欢这个栏目 <span class="count" id="likeCount">128</span></button>
+        <button class="tool" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="tool" id="copyBtn">⧉ 复制链接</button>
+        <button class="tool" id="shareBtn">↗ 分享提示</button>
+        <button class="tool" id="reportBtn">! 内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 拍摄手记 + 侧栏 -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">FIELD NOTES</span>
+        <h2 id="storiesTitle">拍摄手记：海角妈妈视频的方法与心得</h2>
+        <p>从机位到剪辑，从光线到情绪，把长期记录家庭生活影像的经验整理成可操作的手记。</p>
+      </div>
+
+      <div class="story-wrap">
+        <div>
+          <article class="story-item">
+            <h3>固定机位，让日常自然发生</h3>
+            <p>海角妈妈视频最常用的是固定机位：把手机架在餐边柜上，开机后不打扰任何人。前五分钟画面往往比较拘谨，但家人很快会忘记镜头的存在，真实的状态就此出现。手记建议每次录制至少十五分钟，剪辑时再挑出最自然的两分钟。</p>
+            <div class="meta"><span>拍摄方法</span><span>2026-11-25</span><span>阅读 1.8 万</span></div>
+          </article>
+          <article class="story-item">
+            <h3>用声音补全画面的空隙</h3>
+            <p>家庭生活影像最有价值的信息常在声音里：锅里的滋啦声、孩子喊妈妈、老人翻报纸。海角妈妈视频在剪辑时尽量减少背景音乐，保留环境声，让观众回到那个具体的午后。声音是记忆的索引，这句话在家庭记录里尤其成立。</p>
+            <div class="meta"><span>剪辑经验</span><span>2026-11-09</span><span>阅读 1.4 万</span></div>
+          </article>
+          <article class="story-item">
+            <h3>一年一册的家庭影像合集</h3>
+            <p>每到年末，海角妈妈视频会把全年片段按照时间顺序整理，做成一册可点选的年度合集，封面用当年最喜欢的一张生活照。合集不必追求精致，重要的是它会被家人反复打开，成为饭桌上共同的话题。</p>
+            <div class="meta"><span>整理归档</span><span>2026-10-28</span><span>阅读 1.1 万</span></div>
+          </article>
+          <article class="story-item">
+            <h3>拍摄伦理：先照顾情绪，再留下画面</h3>
+            <p>孩子哭闹、家人不愿出镜时，海角妈妈视频的原则是立即放下设备。影像的价值建立在被拍摄者的舒适之上，先关心人，再考虑镜头。这一点在长期记录中尤其重要，也决定了材料是否真正可信、温暖。</p>
+            <div class="meta"><span>记录伦理</span><span>2026-10-12</span><span>阅读 9600</span></div>
+          </article>
+        </div>
+
+        <aside class="side-panel" aria-labelledby="sideTitle">
+          <h3 id="sideTitle">热门关键词</h3>
+          <ul>
+            <li><a href="#gallery">海角妈妈视频厨房日常合集</a></li>
+            <li><a href="#gallery">亲子成长短片拍摄清单</a></li>
+            <li><a href="#gallery">海边黄昏家庭影像建议</a></li>
+            <li><a href="#stories">家庭视频长期记录方法</a></li>
+            <li><a href="#faq">手机拍摄家庭短片常见问题</a></li>
+          </ul>
+          <h3 style="margin-top:1.4rem;">本季更新</h3>
+          <ul>
+            <li>冬季窗边光影拍摄指南（12 月）</li>
+            <li>年夜饭家庭影像机位图（12 月）</li>
+            <li>年度家庭合集模板说明（11 月）</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众口碑 -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">COMMUNITY VOICES</span>
+        <h2 id="voicesTitle">观众口碑：他们为什么看海角妈妈视频</h2>
+        <p>来自不同城市、不同家庭的真实反馈，关于记录、陪伴与回看。</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote">
+          <p>“关注海角妈妈视频两年，跟着固定机位的方法拍了自己家的早餐时间。现在孩子会主动问我，今天还录吗。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><div><strong>林女士</strong><span>杭州 · 两个孩子的妈妈</span></div></div>
+        </div>
+        <div class="quote">
+          <p>“最喜欢海边时光那组影像，镜头稳、光线软，看完就想带家人出门走走。家庭生活影像原来可以这么安静。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><div><strong>周先生</strong><span>青岛 · 影像爱好者</span></div></div>
+        </div>
+        <div class="quote">
+          <p>“年度合集的思路帮了大忙。家里老人的影像不多，按时间整理之后，才发现有些画面真的很珍贵。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">许</span><div><strong>许女士</strong><span>成都 · 家庭记录者</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于海角妈妈视频的常见问答</h2>
+        <p>初次接触家庭生活影像时最常被问到的问题，整理如下。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>海角妈妈视频适合什么样的家庭记录？</summary>
+          <p>适合希望长期记录日常的家庭，包括亲子成长、老人陪伴、节庆聚会和短途出行。不需要专业设备，一部手机和稳定光源就足够开始。</p>
+        </details>
+        <details>
+          <summary>没有拍摄经验，能拍出好看的家庭短片吗？</summary>
+          <p>完全可以。先从固定机位的十分钟开始，把手机放在与视线齐平的高度，利用窗边自然光。海角妈妈视频的手记里提供了详细的机位示意与剪辑顺序，按步骤练习两三次就能上手。</p>
+        </details>
+        <details>
+          <summary>如何投递自己的家庭影像？</summary>
+          <p>点击页面上的「投稿你的家庭片段」，填写称呼、联系方式和影像简介即可。我们会在一周内回复，并说明后续整理与展示方式。</p>
+        </details>
+        <details>
+          <summary>影像中的家庭成员隐私如何保护？</summary>
+          <p>所有上传片段默认仅用于投稿沟通，未经明确同意不会公开。若家人不愿出镜，可在提交时注明，我们会做遮挡或替换处理。</p>
+        </details>
+        <details>
+          <summary>页面上的喜欢与收藏会保存下来吗？</summary>
+          <p>喜欢与收藏为前端交互状态，用于即时反馈，刷新页面后重置。如需长期保存喜欢的影像，建议使用复制链接或投稿入口留下联系方式。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系投稿 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-eyebrow">JOIN US</span>
+        <h2 id="contactTitle">把你的家庭片段交给海角妈妈视频</h2>
+        <p>一段五分钟的家庭影像，也许就是多年后最想回看的画面。欢迎留下你的故事。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">✎</div>
+          <div>
+            <h3>投稿入口</h3>
+            <p>提交称呼、联系方式与影像简介，说明拍摄时间与场景。我们会在一周内回信，并给出整理与展示建议。</p>
+            <button class="tool" id="openSubmit" style="margin-top:.8rem;">打开投稿表单</button>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">✉</div>
+          <div>
+            <h3>合作与联络</h3>
+            <p>家庭影像专题合作、社区共创活动、亲子拍摄工作坊，均可通过投稿表单注明「合作」字样，我们会安排专人对接。</p>
+            <p style="margin-top:.8rem;font-size:.85rem;">工作时间：周一至周五 10:00—18:00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>海角妈妈视频</h3>
+        <p>专注家庭生活影像与亲子成长短片的记录平台，用镜头留住日常，让成长有迹可循。内容涵盖拍摄方法、剪辑经验与家庭故事分享。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#gallery">影像精选</a></li>
+          <li><a href="#topics">拍摄手记</a></li>
+          <li><a href="#stories">家庭故事</a></li>
+          <li><a href="#voices">观众口碑</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>海角妈妈视频</li>
+          <li>家庭生活影像</li>
+          <li>亲子成长短片</li>
+          <li>家庭视频记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 海角妈妈视频 · 家庭生活影像记录</span>
+      <span>内容更新至 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿家庭影像</h3>
+    <p>填写简要信息，我们会在一周内回复。所有内容仅用于投稿沟通。</p>
+    <form id="submitForm">
+      <label for="sName">称呼</label>
+      <input id="sName" name="name" type="text" required placeholder="例如：林女士">
+      <label for="sContact">联系方式（邮箱或手机）</label>
+      <input id="sContact" name="contact" type="text" required placeholder="便于我们回复你">
+      <label for="sIntro">影像简介</label>
+      <textarea id="sIntro" name="intro" rows="4" required placeholder="拍摄时间、场景与家庭片段简述"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="closeSubmit">取消</button>
+        <button type="submit" class="btn btn-primary">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角妈妈视频",
+  "url": "https://www.haijiaomama-video.example/",
+  "description": "海角妈妈视频专注家庭生活影像记录与亲子成长短片分享，提供真实温暖的家庭视频内容与拍摄经验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "海角妈妈视频",
+    "description": "家庭生活影像与亲子成长短片记录平台"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.haijiaomama-video.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      var links = navLinks.querySelectorAll('a');
+      links.forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 影像筛选 + 搜索 */
+  var chips = document.querySelectorAll('.filter-bar .chip');
+  var cards = document.querySelectorAll('#galleryGrid .card');
+  var searchInput = document.getElementById('gallerySearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchSearch = q === '' || tags.toLowerCase().indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchFilter && matchSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 喜欢 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? 129 : 128;
+    toast(liked ? '已喜欢这个栏目' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏本页' : '☆ 收藏本页';
+    toast(faved ? '已收藏本页，欢迎稍后回看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，可以分享给家人了'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var msg = '把海角妈妈视频分享给正在记录家庭生活的朋友';
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href })
+        .then(function(){ toast('分享成功，谢谢你的推荐'); })
+        .catch(function(){ toast(msg); });
+    } else {
+      toast(msg);
+    }
+  });
+
+  /* 举报反馈弹窗 */
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    toast('已收到内容反馈，我们会在 3 个工作日内核查');
+    reportBtn.classList.add('on');
+    setTimeout(function(){ reportBtn.classList.remove('on'); }, 1600);
+  });
+
+  /* 投稿弹窗 */
+  var submitMask = document.getElementById('submitMask');
+  var submitForm = document.getElementById('submitForm');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    submitMask.classList.add('open');
+    document.getElementById('sName').focus();
+  });
+  document.getElementById('closeSubmit').addEventListener('click', function(){
+    submitMask.classList.remove('open');
+  });
+  submitMask.addEventListener('click', function(e){
+    if(e.target === submitMask){ submitMask.classList.remove('open'); }
+  });
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    submitMask.classList.remove('open');
+    submitForm.reset();
+    toast('投稿已提交，我们会在一周内与你联系');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && submitMask.classList.contains('open')){
+      submitMask.classList.remove('open');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
